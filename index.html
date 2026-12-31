@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050510">
+  <title>THE 2027 IMPOSSIBILITY ENGINE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <canvas id="universe"></canvas>
+
+  <main id="app">
+
+    <div class="topbar">
+      <span>PROJECT 00</span>
+      <span id="systemStatus">SYSTEM STANDBY</span>
+    </div>
+
+    <section id="intro" class="screen active">
+      <div class="eyebrow">AN EXPERIMENT IN TIME</div>
+
+      <h1>THE<br><span>IMPOSSIBILITY</span><br>ENGINE</h1>
+
+      <p class="description">
+        Something happened between two years.
+        We are trying to understand what.
+      </p>
+
+      <div class="coordinates">
+        TEMPORAL COORDINATES: UNKNOWN<br>
+        SYSTEM DATE: 31.12.2026<br>
+        DESTINATION: 01.01.2027
+      </div>
+
+      <button id="startBtn" class="mainButton">
+        ENTER THE UNKNOWN →
+      </button>
+    </section>
+
+    <section id="choice" class="screen">
+      <div class="eyebrow">VARIABLE 001</div>
+
+      <h2>ONE WORD.<br>YOUR NEXT CHAPTER.</h2>
+
+      <p class="description">
+        What do you want your 2027 to represent?
+      </p>
+
+      <div class="choices">
+        <button class="choice" data-value="COURAGE">COURAGE</button>
+        <button class="choice" data-value="DISCOVERY">DISCOVERY</button>
+        <button class="choice" data-value="FREEDOM">FREEDOM</button>
+        <button class="choice" data-value="CREATION">CREATION</button>
+      </div>
+    </section>
+
+    <section id="fracture" class="screen">
+      <div class="eyebrow">TEMPORAL ANOMALY DETECTED</div>
+
+      <h2 id="fractureTitle">THE YEARS ARE COLLIDING.</h2>
+
+      <p class="description" id="fractureText">
+        Your choice has been recorded.
+      </p>
+
+      <div class="yearDisplay">
+        <span>2026</span>
+        <span class="dividerYear">→</span>
+        <span class="newYear">2027</span>
+      </div>
+
+      <button id="revealBtn" class="mainButton">
+        WITNESS THE EVENT →
+      </button>
+    </section>
+
+    <section id="final" class="screen">
+      <div class="eyebrow">TRANSMISSION COMPLETE</div>
+
+      <h1 class="finalTitle">YOU CREATED<br>YOUR OWN<br><span>UNIVERSE.</span></h1>
+
+      <div class="artifact">
+        <div class="artifactLabel">YOUR 2027 SIGNATURE</div>
+        <div id="signature">000000</div>
+        <div id="finalWord">COURAGE</div>
+        <div class="artifactLabel">A NEW CHAPTER BEGINS</div>
+      </div>
+
+      <p class="description">
+        The future isn't a file waiting to be opened.
+        It's something you create.
+      </p>
+
+      <h2 class="happy">HAPPY NEW YEAR 2027</h2>
+
+      <button id="shareBtn" class="mainButton">
+        SHARE YOUR TRANSMISSION ↗
+      </button>
+
+      <button id="restartBtn" class="secondaryButton">
+        RESTART EXPERIMENT
+      </button>
+    </section>
+
+    <footer>AN EXPERIMENT BY YOU // 2027</footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
