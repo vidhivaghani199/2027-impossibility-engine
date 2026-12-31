@@ -1,0 +1,256 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  --background: #050510;
+  --purple: #a879ff;
+  --white: #f5f0ff;
+  --muted: #9b91ae;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--white);
+  font-family: 'Space Mono', monospace;
+  overflow: hidden;
+}
+
+#universe {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+#app {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--purple);
+}
+
+.screen {
+  display: none;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 750px;
+  width: 100%;
+  margin: auto;
+  padding: 25px 10px;
+  animation: appear 1s ease;
+}
+
+.screen.active {
+  display: flex;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.eyebrow {
+  color: var(--purple);
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 28px;
+}
+
+h1, h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(36px, 8vw, 75px);
+  line-height: 1.25;
+  letter-spacing: 5px;
+}
+
+h1 span, .finalTitle span {
+  color: var(--purple);
+  text-shadow: 0 0 30px #9955ff;
+}
+
+h2 {
+  font-size: clamp(23px, 5vw, 37px);
+  line-height: 1.5;
+}
+
+.description {
+  max-width: 480px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.coordinates {
+  border: 1px solid #493568;
+  padding: 20px;
+  margin: 25px 0;
+  color: #a78acb;
+  font-size: 10px;
+  line-height: 2.3;
+  text-align: left;
+}
+
+button {
+  font-family: 'Space Mono', monospace;
+  cursor: pointer;
+}
+
+.mainButton {
+  padding: 17px 25px;
+  margin-top: 25px;
+  background: var(--purple);
+  border: 1px solid var(--purple);
+  color: #080510;
+  font-weight: bold;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.mainButton:hover {
+  box-shadow: 0 0 35px #a879ff;
+  transform: scale(1.04);
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 15px;
+  width: min(100%, 440px);
+  margin-top: 30px;
+}
+
+.choice, .secondaryButton {
+  border: 1px solid #8056bd;
+  background: #100b20;
+  color: white;
+  padding: 20px 10px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.choice:hover {
+  background: #a879ff;
+  color: #080510;
+  box-shadow: 0 0 20px #a879ff;
+}
+
+.yearDisplay {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(30px, 8vw, 65px);
+  margin: 30px 0;
+}
+
+.dividerYear {
+  color: var(--purple);
+}
+
+.newYear {
+  text-shadow: 0 0 30px #a879ff;
+  color: #c7a7ff;
+}
+
+.artifact {
+  border: 1px solid #9468cf;
+  background: #100b20dd;
+  box-shadow: 0 0 35px #8050ba55;
+  padding: 28px;
+  width: min(100%, 400px);
+  margin: 20px 0;
+}
+
+.artifactLabel {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--muted);
+}
+
+#signature {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(30px, 8vw, 48px);
+  color: #d3b1ff;
+  margin: 20px 0;
+  letter-spacing: 5px;
+}
+
+#finalWord {
+  font-family: 'Orbitron', sans-serif;
+  color: white;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+}
+
+.happy {
+  color: #d1a8ff;
+  font-size: clamp(15px, 4vw, 23px);
+}
+
+.secondaryButton {
+  margin-top: 12px;
+  padding: 13px 20px;
+}
+
+footer {
+  text-align: center;
+  color: #665777;
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 12px;
+}
+
+@media (max-width: 480px) {
+  #app {
+    padding: 18px;
+  }
+
+  h1 {
+    letter-spacing: 2px;
+  }
+
+  .choices {
+    gap: 10px;
+  }
+
+  .choice {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
